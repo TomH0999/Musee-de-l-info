@@ -1,8 +1,8 @@
 var i = 0;
 
-function affiche(){
-    document.getElementById('affiche').style.display = 'block';
-    document.getElementById('affiche').style.display = 'block';
+function lancerJeuVoitureElec() {
+    const jeu = document.getElementById('voiture-elec');
+    jeu.classList.remove('cachee');
 }
 
 function move() {

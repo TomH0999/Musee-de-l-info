@@ -6,23 +6,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Musée de l'informatique (2006 -> 2046)</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/styleVoitureElec.css">
+
+    <style>
+        #terrain {
+            background-color: #2c3e50 !important;
+        }
+
+        #joueur {
+            background-color: #e94560 !important;
+            border-radius: 50%;
+        }
+
+        .element {
+            background-color: #4ecca3 !important;
+            border: 2px solid #fff;
+        }
+    </style>
+
 </head>
-
-<style>
-    #terrain {
-        background-color: #2c3e50 !important;
-    }
-
-    #joueur {
-        background-color: #e94560 !important;
-        border-radius: 50%;
-    }
-
-    .element {
-        background-color: #4ecca3 !important;
-        border: 2px solid #fff;
-    }
-</style>
 
 <body>
 
@@ -66,30 +68,19 @@
             </header>
 
             <div id="fenetre-corps">
-                <div id="voitureElec">
-                    <header>
-                        <h3>
-                            Charger la voiture Electrique
-                        </h3>
-                    </header>
-
-                    <div>
-                        <div id="myProgress">
-                            <div id="myBar"></div>
-                        </div>
-
-                        <br>
-                        <button onmousedown="move()">Click Me</button>
+                <div id="voiture-elec" class="cachee">
+                    <div id="myProgress">
+                        <div id="myBar"></div>
                     </div>
-
+                    <button onmousedown="move()">Cliquez</button>
                 </div>
             </div>
 
         </div>
     </div>
 
+    <script src="js/games/voitureElec.js" defer></script>
     <script src="js/script.js" defer></script>
-    <script src="js/games/voitureElec.js"></script>
 </body>
 
 </html>
