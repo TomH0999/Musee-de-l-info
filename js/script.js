@@ -25,13 +25,15 @@ function ouvrirFenetre(element) {
     fenetreTitre.textContent = element.dataset.titre;
     fenetre.classList.remove('cachee');
 
-    if (element.dataset.activite === 'turing') lancerJeuTuring(fenetreCorps); // juste un exemple
-    if (element.dataset.activite === 'voiture-elec') lancerJeuVoitureElec(fenetreCorps);
+    if (element.dataset.activite === 'turing') lancerJeuTuring(); // juste un exemple
+    if (element.dataset.activite === 'voiture-elec') lancerJeuVoitureElec();
 }
 
 btnFermer.addEventListener('click', () => {
     fenetre.classList.add('cachee');
-    fenetreCorps.innerHTML = '';
+    document.querySelectorAll('#fenetre-corps > div').forEach((jeu) => {
+        jeu.classList.add('cachee');
+    });
 });
 
 elements.forEach((element) => {
