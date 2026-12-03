@@ -105,6 +105,12 @@ body {
     background-image: url('../Ressources\ Images/affiche-turing.png');
 }
 
+#element-flappy-tesla{
+    left: 400px;
+    top: 246px;
+    background-image: url('../Ressources\ Images/affiche-turing.png');
+}
+
 #element-autre {
     left: 400px;
     top: 246px;
