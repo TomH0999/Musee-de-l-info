@@ -2,6 +2,7 @@ var i = 0;
 
 function affiche(){
     document.getElementById('affiche').style.display = 'block';
+    document.getElementById('affiche').style.display = 'block';
 }
 
 function move() {
