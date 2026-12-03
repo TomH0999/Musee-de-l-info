@@ -1,12 +1,12 @@
-#voiture-elec {
+#voitureElec {
   display: block;
 }
 
-#voiture-elec h1,
-#voiture-elec h2,
-#voiture-elec h3,
-#voiture-elec h4,
-#voiture-elec p {
+#voitureElec h1,
+#voitureElec h2,
+#voitureElec h3,
+#voitureElec h4,
+#voitureElec p {
   color: white;
 }
 
@@ -21,7 +21,23 @@ label {
 }
 
 #myBar {
+  padding: 10px;
   width: 1%;
   height: 30px;
   background-color: aqua;
+}
+
+#Recharge{
+  width: 150px;
+  height: 50px;
+  border-radius: 5%;
+
+  color:white;
+  background: none;
+  border-color:aqua ;
+}
+
+#Recharge:hover{
+  background-color: aqua;
+  color:blue;
 }

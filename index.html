@@ -7,24 +7,24 @@
     <title>Musée de l'informatique (2006 -> 2046)</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/styleVoitureElec.css">
-
-    <style>
-        #terrain {
-            background-color: #2c3e50 !important;
-        }
-
-        #joueur {
-            background-color: #e94560 !important;
-            border-radius: 50%;
-        }
-
-        .element {
-            background-color: #4ecca3 !important;
-            border: 2px solid #fff;
-        }
-    </style>
-
+    <link rel="stylesheet" href="css/styleFlappyTesla.css">
 </head>
+
+<style>
+    #terrain {
+        background-color: #2c3e50 !important;
+    }
+
+    #joueur {
+        background-color: #e94560 !important;
+        border-radius: 50%;
+    }
+
+    .element {
+        background-color: #4ecca3 !important;
+        border: 2px solid #fff;
+    }
+</style>
 
 <body>
 
@@ -51,9 +51,13 @@
             </div>
 
             <div class="element" id="element-voiture-elec" data-x="150" data-y="326" data-activite="voiture-elec"
-                data-titre="Charger la voiture Electrique">
+                data-titre="Charger la voiture Electrique entr 90% et 99%"js/games/voitureElec.js>
             </div>
 
+            <div class="element" id="element-flappy-tesla" data-x="400" data-y="326" data-activite="flappy-tesla"
+                data-titre="Arriver à votre destination" js/games/voitureElec.js>
+            </div>
+    
         </section>
 
 
@@ -68,19 +72,42 @@
             </header>
 
             <div id="fenetre-corps">
-                <div id="voiture-elec" class="cachee">
-                    <div id="myProgress">
-                        <div id="myBar"></div>
+                <div id="voitureElec" class="cachee">
+                    <header>
+                        <h3>
+                            Batterie en % : 
+                        </h3>
+                    </header>
+                    <div class="games">
+                        <div id="myProgress">
+                            <div id="myBar"></div>
+                        </div>
+
+                        <br>
+                        <button id="btnAccel" onmousedown="move()" onmouseup="stopmove()" onmouseleave="stopmove()"
+                        ontouchstart="move()" ontouchend="stopmove()">Recharger</button>   
                     </div>
-                    <button onmousedown="move()">Cliquez</button>
+
                 </div>
+
+                </div>
+
+                <div id="flappy-tesla" class="cachee">
+                    <div class="background">
+
+                    <img class="tesla" src="Ressources Images/Voiture-volante.png" alt="Voiture-volante">
+                    <div class="message">
+                        Press Enter To Start Game
+                    </div>
+                    </div>
             </div>
 
         </div>
     </div>
 
-    <script src="js/games/voitureElec.js" defer></script>
     <script src="js/script.js" defer></script>
+    <script src="js/games/voitureElec.js"></script>
+    <script src="js/games/flappyTesla.js"></script>
 </body>
 
 </html>
