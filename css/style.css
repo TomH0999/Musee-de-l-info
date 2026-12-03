@@ -35,7 +35,7 @@ body {
     width: 1250px;
     height: 700px;
 
-    background-image: url('Ressources\ Images/fond-terrain.png');
+    background-image: url('../Ressources\ Images/fond-terrain.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -48,11 +48,11 @@ body {
     width: 48px;
     height: 48px;
 
-    background-image: url('Ressources\ Images/joueur.png');
+    background-image: url('../Ressources\ Images/joueur.png');
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
-    
+
     z-index: 10;
     will-change: transform;
     transform: translate(0px, calc(350px - 24px));
@@ -65,6 +65,9 @@ body {
     left: 0;
     width: 0px;
     height: 100%;
+    background: linear-gradient(90deg, rgba(10, 10, 15, 0.96) 75%, rgba(10, 10, 15, 0) 100%);
+    z-index: 20;
+    pointer-events: none;
 }
 
 .element {
@@ -96,19 +99,19 @@ body {
 #element-turing {
     left: 550px;
     top: 246px;
-    background-image: url('Ressources\ Images/affiche-turing.png');
+    background-image: url('../Ressources\ Images/affiche-turing.png');
 }
 
 #element-autre {
     left: 400px;
     top: 246px;
-    background-image: url('Ressources\ Images/affiche-autre.png');
+    background-image: url('../Ressources\ Images/affiche-autre.png');
 }
 
 #element-voiture-elec {
     left: 150px;
     top: 246px;
-    background-image: url('Ressources\ Images/affiche-turing.png');
+    background-image: url('../Ressources\ Images/affiche-turing.png');
 }
 
 /* fenêtre */
@@ -123,8 +126,8 @@ body {
     z-index: 100;
 }
 
-#fenetre.cachee {
-    display: none;
+.cachee {
+    display: none !important;
 }
 
 #fenetre-contenu {
@@ -132,7 +135,7 @@ body {
     color: #fff;
     width: 600px;
     max-width: 90%;
-    border: 2px dolid #4ecca3;
+    border: 2px solid #4ecca3;
     border-radius: 10px;
     padding: 20px;
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8);

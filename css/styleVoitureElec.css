@@ -1,10 +1,15 @@
-#voitureElec{
-    display: none;
+#voiture-elec {
+  display: block;
 }
 
-h1,h2,h3,h4,p{
-    color: white;
+#voiture-elec h1,
+#voiture-elec h2,
+#voiture-elec h3,
+#voiture-elec h4,
+#voiture-elec p {
+  color: white;
 }
+
 label {
   padding-right: 10px;
   font-size: 1rem;
