@@ -2,6 +2,11 @@ var i = 0, id = null, width = 0;
 var acc = 1;
 var maxAcc = 7;
 
+function lancerJeuVoitureElec(){
+    const element = document.querySelector('#voitureElec');
+    element.classList.remove('cachee');
+}
+
 function move() {
     if (i == 0) {
         i = 1;

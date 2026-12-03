@@ -7,6 +7,7 @@
     <title>Musée de l'informatique (2006 -> 2046)</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/styleVoitureElec.css">
+    <link rel="stylesheet" href="css/styleFlappyTesla.css">
 </head>
 
 <style>
@@ -50,9 +51,13 @@
             </div>
 
             <div class="element" id="element-voiture-elec" data-x="150" data-y="326" data-activite="voiture-elec"
-                data-titre="Charger la voiture Electrique entr 90% et 99%">
+                data-titre="Charger la voiture Electrique entr 90% et 99%"js/games/voitureElec.js>
             </div>
 
+            <div class="element" id="element-flappy-tesla" data-x="400" data-y="326" data-activite="flappy-tesla"
+                data-titre="Arriver à votre destination" js/games/voitureElec.js>
+            </div>
+    
         </section>
 
 
@@ -67,7 +72,7 @@
             </header>
 
             <div id="fenetre-corps">
-                <div id="voitureElec">
+                <div id="voitureElec" class="cachee">
                     <header>
                         <h3>
                             Batterie en % : 
@@ -84,6 +89,17 @@
                     </div>
 
                 </div>
+
+                </div>
+
+                <div id="flappy-tesla" class="cachee">
+                    <div class="background">
+
+                    <img class="tesla" src="Ressources Images/Voiture-volante.png" alt="Voiture-volante">
+                    <div class="message">
+                        Press Enter To Start Game
+                    </div>
+                    </div>
             </div>
 
         </div>
@@ -91,6 +107,7 @@
 
     <script src="js/script.js" defer></script>
     <script src="js/games/voitureElec.js"></script>
+    <script src="js/games/flappyTesla.js"></script>
 </body>
 
 </html>

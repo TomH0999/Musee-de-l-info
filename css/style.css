@@ -12,9 +12,12 @@ body {
     background-color: #121212;
     font-family: system-ui, sans-serif;
     user-select: none;
+    overflow: hidden;
 }
 
 #jeu {
+    flex-shrink: 0;
+    transform-origin: center center;
     border: 3px solid #2c3e50;
     border-radius: 10px;
     overflow: hidden;

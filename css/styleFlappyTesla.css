@@ -1,0 +1,45 @@
+/* Le jeu s'adapte à la largeur de son conteneur (#fenetre-contenu) :
+   tout est en % (hauteur/position) ou en cqw (1cqw = 1% de la largeur du .background) */
+.background {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    container-type: inline-size;
+    background-color: skyblue;
+}
+
+.tesla {
+    position: absolute;
+    width: 12cqw;
+    height: auto;
+    top: 40%;
+    left: 30%;
+    z-index: 100;
+}
+
+.pipe_sprite {
+    position: absolute;
+    top: 40%;
+    left: 100%;
+    height: 70%;
+    width: 6%;
+    background-color: green;
+}
+
+.message {
+    position: absolute;
+    z-index: 10;
+    font-size: 5cqw;
+    font-weight: 100;
+    color: black;
+    top: 12%;
+    left: 20%;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* Fenêtre plus grande quand Flappy Tesla est affiché (le jeu suit sa largeur) */
+#fenetre-contenu:has(#flappy-tesla:not(.cachee)) {
+    width: 900px;
+}
