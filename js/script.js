@@ -1,16 +1,38 @@
 const joueur = document.getElementById('joueur');
 const elements = document.querySelectorAll('.element');
+const fenetre = document.getElementById('fenetre');
+const fenetreTitre = document.getElementById('fenetre-titre');
+const fenetreCorps = document.getElementById('fenetre-corps');
+const btnFermer = document.getElementById('btn-fermer');
 
-joueur.style.transform = 'translate(35px, 326px)';
+setTimeout(() => {
+    joueur.style.transform = 'translate(35px, 326px)';
+}, 100);
 
 function deplacerVersElement(element) {
-    const x = element.dataset.x;
-    const y = element.dataset.y;
-    joueur.style.transform = `translate(${x}px, ${y}px)`;
+    const cible = `translate(${element.dataset.x}px, ${element.dataset.y}px)`;
+
+    if (joueur.style.transform === cible) {
+        ouvrirFenetre(element);
+        return;
+    }
+
+    joueur.style.transform = cible;
+    joueur.addEventListener('transitionend', () => ouvrirFenetre(element), { once: true });
 }
 
+function ouvrirFenetre(element) {
+    fenetreTitre.textContent = element.dataset.titre;
+    fenetre.classList.remove('cachee');
+
+    if (element.dataset.activite === 'turing') lancerJeuTuring(fenetreCorps); // juste un exemple
+}
+
+btnFermer.addEventListener('click', () => {
+    fenetre.classList.add('cachee');
+    fenetreCorps.innerHTML = '';
+});
+
 elements.forEach((element) => {
-    element.addEventListener('click', () => {
-        deplacerVersElement(element);
-    });
+    element.addEventListener('click', () => deplacerVersElement(element));
 });
