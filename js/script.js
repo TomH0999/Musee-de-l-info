@@ -27,6 +27,7 @@ function ouvrirFenetre(element) {
 
     if (element.dataset.activite === 'turing') lancerJeuTuring(); // juste un exemple
     if (element.dataset.activite === 'voiture-elec') lancerJeuVoitureElec();
+    if (element.dataset.activite === 'flappy-tesla') lancerJeuFlappyTesla();
 }
 
 btnFermer.addEventListener('click', () => {
@@ -39,3 +40,14 @@ btnFermer.addEventListener('click', () => {
 elements.forEach((element) => {
     element.addEventListener('click', () => deplacerVersElement(element));
 });
+// Mise à l'échelle du jeu selon la taille de la fenêtre
+const jeu = document.getElementById('jeu');
+
+function ajusterEchelle() {
+    // offsetWidth/offsetHeight ignorent le transform : on a la taille réelle (bordures incluses)
+    const k = Math.min(window.innerWidth / jeu.offsetWidth, window.innerHeight / jeu.offsetHeight);
+    jeu.style.transform = `scale(${k})`;
+}
+
+ajusterEchelle();
+window.addEventListener('resize', ajusterEchelle);
