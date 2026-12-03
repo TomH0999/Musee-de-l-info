@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #121212;
+    font-family: system-ui, sans-serif;
+    user-select: none;
+}
+
+#jeu {
+    border: 3px solid #2c3e50;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+#hud {
+    background-color: #1e272e;
+    color: #fff;
+    padding: 10px 16px;
+    font-weight: bold;
+    font-size: 15px;
+    border-bottom: 2px solid #2c3e50;
+}
+
+#terrain {
+    position: relative;
+    width: 1250px;
+    height: 700px;
+
+    background-image: url('Ressources\ Images/fond-terrain.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#joueur {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 48px;
+    height: 48px;
+
+    background-image: url('Ressources\ Images/joueur.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    z-index: 10;
+    will-change: transform;
+}
+
+#mur-oubli {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0px;
+    height: 100%;
+}
+
+.element {
+    position: absolute;
+    height: 64px;
+    width: 45px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    z-index: 5;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.element:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 8px #4ecca3);
+}
+
+.element.oublie {
+    filter: grayscale(100%) brightness(35%);
+    opacity: 0.4;
+    pointer-events: none;
+    cursor: not-allowed;
+}
+
+/* les éléments : */
+
+#element-turing {
+    left: 150px;
+    top: 100px;
+    background-image: url('Ressources\ Images/affiche-turing.png');
+}
+
+#element-autre {
+    left: 550px;
+    top: 120px;
+    background-image: url('Ressources\ Images/affiche-autre.png');
+}
+
+/* fenêtre */
+
+#fenetre {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+#fenetre.cachee {
+    display: none;
+}
+
+#fenetre-contenu {
+    background-color: #1e272e;
+    color: #fff;
+    width: 600px;
+    max-width: 90%;
+    border: 2px dolid #4ecca3;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8);
+}
+
+#fenetre-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #34495e;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+#fenetre-titre {
+    font-size: 1.2rem;
+    color: #4ecca3;
+}
+
+#btn-fermer {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+#btn-fermer:hover {
+    color: #e94560;
+}

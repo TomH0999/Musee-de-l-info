@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musée de l'informatique (2006 -> 2046)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main id="jeu">
+
+        <header id="hud">
+
+            <span id="info-action">Cliquez sur un élément pour vous y rendre</span>
+
+        </header>
+
+        <section id="terrain">
+
+            <div id="mur-oubli"></div>
+
+            <div id="joueur"></div>
+
+            <div class="element" id="element-turing" data-x="150" data-y="160" data-activite="turing"
+                data-titre="Test de Turing : Êtes-vous humain ?">
+            </div>
+
+            <div class="element" id="element-autre" data-x="550" data-y="180" data-activite="autre"
+                data-titre="Autre : autre">
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="fenetre" class="cachee">
+        <div id="fenetre-contenu">
+
+            <header id="fenetre-header">
+                <h2 id="fenetre-titre">Titre de la Fenêtre</h2>
+                <button id="btn-fermer" title="Fermer">✕</button>
+            </header>
+
+            <div id="fenetre-corps"></div>
+
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
