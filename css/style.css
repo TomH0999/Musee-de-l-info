@@ -94,7 +94,7 @@ body {
 /* les éléments : */
 
 #element-turing {
-    left: 150px;
+    left: 550px;
     top: 246px;
     background-image: url('Ressources\ Images/affiche-turing.png');
 }
@@ -103,6 +103,12 @@ body {
     left: 400px;
     top: 246px;
     background-image: url('Ressources\ Images/affiche-autre.png');
+}
+
+#element-voiture-elec {
+    left: 150px;
+    top: 246px;
+    background-image: url('Ressources\ Images/affiche-turing.png');
 }
 
 /* fenêtre */

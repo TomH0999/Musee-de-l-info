@@ -26,6 +26,7 @@ function ouvrirFenetre(element) {
     fenetre.classList.remove('cachee');
 
     if (element.dataset.activite === 'turing') lancerJeuTuring(fenetreCorps); // juste un exemple
+    if (element.dataset.activite === 'voiture-elec') lancerJeuVoitureElec(fenetreCorps);
 }
 
 btnFermer.addEventListener('click', () => {
