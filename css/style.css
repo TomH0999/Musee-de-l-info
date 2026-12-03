@@ -55,6 +55,8 @@ body {
     
     z-index: 10;
     will-change: transform;
+    transform: translate(0px, calc(350px - 24px));
+    transition: transform 0.8s ease-in-out;
 }
 
 #mur-oubli {
@@ -93,13 +95,13 @@ body {
 
 #element-turing {
     left: 150px;
-    top: 100px;
+    top: 246px;
     background-image: url('Ressources\ Images/affiche-turing.png');
 }
 
 #element-autre {
-    left: 550px;
-    top: 120px;
+    left: 400px;
+    top: 246px;
     background-image: url('Ressources\ Images/affiche-autre.png');
 }
 
