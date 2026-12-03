@@ -8,11 +8,22 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-  <style>
-    #terrain { background-color: #2c3e50 !important; }
-    #joueur { background-color: #e94560 !important; border-radius: 50%; }
-    .element { background-color: #4ecca3 !important; border: 2px solid #fff; }
-  </style>
+<style>
+    #terrain {
+        background-color: #2c3e50 !important;
+    }
+
+    #joueur {
+        background-color: #e94560 !important;
+        border-radius: 50%;
+    }
+
+    .element {
+        background-color: #4ecca3 !important;
+        border: 2px solid #fff;
+    }
+</style>
+
 <body>
 
     <main id="jeu">
@@ -29,7 +40,7 @@
 
             <div id="joueur"></div>
 
-            <div class="element" id="element-turing" data-x="150" data-y="326" data-activite="turing"
+            <div class="element" id="element-turing" data-x="550" data-y="326" data-activite="turing"
                 data-titre="Test de Turing : Êtes-vous humain ?">
             </div>
 
@@ -37,27 +48,12 @@
                 data-titre="Autre : autre">
             </div>
 
-        </section>
-
-        <div id="voitureElec">
-            <header>
-                <h3>
-                    Charger la voiture Electrique
-                </h3>
-            </header>
-
-            <div>
-                <div id="myProgress">
-                    <div id="myBar"></div>
-                </div>
-
-                <br>
-                <button onmousedown="move()">Click Me</button>
+            <div class="element" id="element-voiture-elec" data-x="150" data-y="326" data-activite="voiture-elec"
+                data-titre="Charger la voiture Electrique">
             </div>
 
-        </div>
+        </section>
 
-        <button id="affiche">Affiche voitureElec</button>
 
     </main>
 
@@ -69,7 +65,25 @@
                 <button id="btn-fermer" title="Fermer">✕</button>
             </header>
 
-            <div id="fenetre-corps"></div>
+            <div id="fenetre-corps">
+                <div id="voitureElec">
+                    <header>
+                        <h3>
+                            Charger la voiture Electrique
+                        </h3>
+                    </header>
+
+                    <div>
+                        <div id="myProgress">
+                            <div id="myBar"></div>
+                        </div>
+
+                        <br>
+                        <button onmousedown="move()">Click Me</button>
+                    </div>
+
+                </div>
+            </div>
 
         </div>
     </div>
