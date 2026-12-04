@@ -10,7 +10,6 @@ function lancerJeuFlappyTesla(){
     const element = document.querySelector('#flappy-tesla');
     element.classList.remove('cachee');
 }
-
   hole.addEventListener('animationiteration', () => {
     var random = Math.random()*3;
     var top = (random*100)+150;
@@ -19,6 +18,7 @@ function lancerJeuFlappyTesla(){
   });
 
   setInterval(function(){
+    resetCounter();
     var characterTop =  
     parseInt(window.getComputedStyle(character).getPropertyValue("top"));
     if(jumping==0){
@@ -32,11 +32,12 @@ function lancerJeuFlappyTesla(){
     if((characterTop>720) || ((blockleft<20) && (blockleft>-50)&& ((cTop<holeTop) || (cTop+20>holeTop+200)))){
       alert("Perdu nombre d'obstacles évités " + counter + "/1O");
       character.style.top = 300 + "px";
-      resetCounter();
+      holeLeft
     }
 
-    if(counter == 3){
+    if(counter >= 3){
       alert("Bravo vous avez esquivé tout les obstacles")
+      resetCounter();
     }
   }, 10);
     
