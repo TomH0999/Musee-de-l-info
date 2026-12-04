@@ -7,7 +7,7 @@ let compteurArtemis = 0;
 let asteroids = [];
 let spawnTimer = 0;
 
-const OBJECTIF = 5;
+const OBJECTIF = 30;
 
 function creerAsteroide() {
     const el = document.createElement('div');
