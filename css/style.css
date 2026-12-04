@@ -15,6 +15,72 @@ body {
     overflow: hidden;
 }
 
+#menu {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 200;
+    overflow: hidden;
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+#menu-background {
+    position: absolute;
+    inset: -20px;
+    background: 
+        radial-gradient(circle at center, rgba(18, 18, 18, 0.55) 0%, rgba(18, 18, 18, 0.95) 100%),
+        url('../Ressources Images/fond.png');
+    background-size: cover;
+    background-position: center;
+    filter: blur(6px);
+    z-index: -1;
+}
+
+#menu::before {
+    content: "MUSÉE DE L'INFORMATIQUE • 2006 → 2046";
+    position: absolute;
+    top: 32%;
+    color: #D4AF37;
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-align: center;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.9);
+    padding: 0 20px;
+}
+
+#menu-btn {
+    padding: 22px 48px;
+    font-size: 1.5rem;
+    letter-spacing: 3px;
+    color: #fff;
+    background-color: #D4AF37;
+    border: 3px solid #967713;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 25px rgba(212, 175, 55, 0.4);
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+#menu-btn:hover {
+    background-color: #e5c14b;
+    transform: scale(1.08);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9), 0 0 35px rgba(212, 175, 55, 0.8);
+}
+
+#menu-btn:active {
+    transform: scale(0.98);
+}
+
+#menu.ferme {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+
 #jeu {
     position: relative;
     flex-shrink: 0;

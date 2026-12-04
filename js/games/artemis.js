@@ -7,7 +7,7 @@ let compteurArtemis = 0;
 let asteroids = [];
 let spawnTimer = 0;
 
-const OBJECTIF = 30;
+const OBJECTIF = 15;
 
 function creerAsteroide() {
     const el = document.createElement('div');
@@ -121,7 +121,7 @@ function gagnerJeu() {
     compteurArtemis = 0;
     jeuActif = false;
     cancelAnimationFrame(boucleId);
-    alert('Félicitations ! Vous avez esquivé 30 astéroïdes !');
+    alert('Félicitations ! Vous avez esquivé 15 astéroïdes !');
     document.querySelectorAll('.asteroide').forEach(el => el.remove());
     artemisConteneur.innerHTML = `
             <div>

@@ -8,6 +8,16 @@ const btnFermer = document.getElementById('btn-fermer');
 const mur = document.getElementById('mur-oubli');
 const compteurOubli = document.getElementById('compteur-oubli');
 const notif = document.getElementById('notifications');
+const menu = document.getElementById('menu');
+const menuBtn = document.getElementById('menu-btn');
+
+menuBtn.addEventListener('click', () => {
+    menu.classList.add('ferme');
+    setTimeout(() => {
+        menu.classList.add('cachee');
+    }, 600);
+    requestAnimationFrame(murAvance); 
+});
 
 let compteur = 0;
 
@@ -117,5 +127,3 @@ function ajusterEchelle() {
 
 ajusterEchelle();
 window.addEventListener('resize', ajusterEchelle);
-
-requestAnimationFrame(murAvance);
