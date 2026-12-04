@@ -41,7 +41,7 @@
             <div class="element" id="element-autre" data-x="900" data-y="450" data-activite="autre"
                 data-titre="Autre : autre">
             </div>
-    
+
         </section>
 
 
@@ -59,7 +59,7 @@
                 <div id="voitureElec" class="cachee">
                     <header>
                         <h3>
-                            Batterie en % : 
+                            Batterie en % :
                         </h3>
                     </header>
                     <div class="games">
@@ -69,24 +69,21 @@
 
                         <br>
                         <button id="btnAccel" onmousedown="move()" onmouseup="stopmove()" onmouseleave="stopmove()"
-                        ontouchstart="move()" ontouchend="stopmove()">Recharger</button>   
+                            ontouchstart="move()" ontouchend="stopmove()">Recharger</button>
                     </div>
 
                 </div>
-
-                </div>
-
                 <div id="flappy-tesla" class="cachee">
-                    <div class="background">
-
-                    <img class="tesla" src="Ressources Images/Voiture-volante.png" alt="Voiture-volante">
-                    <div class="message">
-                        Press Enter To Start Game
-                    </div>
-                    </div>
+                <div id="game">
+                    <div id="block"></div>
+                    <div id="hole"></div>
+                    <div id="character"></div>
+                </div>
             </div>
-
+            </div>
         </div>
+
+    </div>
     </div>
 
     <script src="js/script.js" defer></script>
