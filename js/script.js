@@ -1,13 +1,28 @@
+const terrain = document.getElementById('terrain');
 const joueur = document.getElementById('joueur');
 const elements = document.querySelectorAll('.element');
 const fenetre = document.getElementById('fenetre');
 const fenetreTitre = document.getElementById('fenetre-titre');
 const fenetreCorps = document.getElementById('fenetre-corps');
 const btnFermer = document.getElementById('btn-fermer');
+const mur = document.getElementById('mur-oubli');
+const compteurOubli = document.getElementById('compteur-oubli');
 
 setTimeout(() => {
     joueur.style.transform = 'translate(35px, 450px)';
 }, 100);
+
+function murAvance() {
+    const largeurMax = terrain.style.width;
+    if (compteur < largeurMax) {
+        compteur++;
+        mur.style.width = `${compteur}px`;
+        compteurOubli.textContent = `${compteur} / ${largeurMax}`;
+        requestAnimationFrame(murAvance);
+    }else {
+        alert('')
+    }
+}
 
 function deplacerVersElement(element) {
     const cible = `translate(${element.dataset.x}px, ${element.dataset.y}px)`;
