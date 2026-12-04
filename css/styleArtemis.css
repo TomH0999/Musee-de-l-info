@@ -17,14 +17,14 @@
 #astero{
     width: 50px;
     height: 50px;
-    background-color: black;
+    background-color: grey;
     position: absolute;   
     left: 0;             
     border-radius: 50%;
-    animation: block 2s infinite linear;
+    animation: asteroDescente 2s infinite linear;
 }   
 
-@keyframes block{
+@keyframes asteroDescente{
     0%{top: 50px}
     100%{top: 400px}
 }
@@ -36,4 +36,10 @@
     top: 70%;
     left: 35%;
     margin: auto;
+}
+
+.asteroide {
+    position: absolute;
+    background-color: grey;
+    border-radius: 50%;
 }
