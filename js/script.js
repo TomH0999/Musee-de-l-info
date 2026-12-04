@@ -50,6 +50,7 @@ function ouvrirFenetre(element) {
 
 btnFermer.addEventListener('click', () => {
     fenetre.classList.add('cachee');
+    if (typeof arreterJeuFlappyTesla === 'function') arreterJeuFlappyTesla();
     document.querySelectorAll('#fenetre-corps > div').forEach((jeu) => {
         jeu.classList.add('cachee');
     });
