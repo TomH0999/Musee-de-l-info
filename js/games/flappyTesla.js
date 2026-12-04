@@ -6,9 +6,8 @@ function lancerJeuFlappyTesla(){
     element.classList.remove('cachee');
 }
 
-function jouerFlappyTesla(){
   hole.addEventListener('animationiteration', () => {
     var random = -((Math.random()*300)+150);
     hole.style.top =  random + "px";
   });
-}
+
