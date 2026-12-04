@@ -18,19 +18,19 @@ body {
 #jeu {
     flex-shrink: 0;
     transform-origin: center center;
-    border: 3px solid #2c3e50;
+    border: 3px solid #D4AF37;
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
 
 #hud {
-    background-color: #1e272e;
+    background-color: #D4AF37;
     color: #fff;
     padding: 10px 16px;
     font-weight: bold;
     font-size: 15px;
-    border-bottom: 2px solid #2c3e50;
+    border-bottom: 2px solid #967713;
 }
 
 #terrain {
@@ -38,7 +38,7 @@ body {
     width: 1250px;
     height: 700px;
 
-    background-image: url('../Ressources\ Images/fond-terrain.png');
+    background-image: url('../Ressources\ Images/fond.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -58,7 +58,7 @@ body {
 
     z-index: 10;
     will-change: transform;
-    transform: translate(0px, calc(350px - 24px));
+    transform: translate(0px, calc(450px));
     transition: transform 0.8s ease-in-out;
 }
 
@@ -75,8 +75,8 @@ body {
 
 .element {
     position: absolute;
-    height: 64px;
-    width: 45px;
+    height: 300px;
+    width: 225px;
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
@@ -99,28 +99,28 @@ body {
 
 /* les éléments : */
 
-#element-turing {
-    left: 550px;
-    top: 246px;
-    background-image: url('../Ressources\ Images/affiche-turing.png');
+#element-voiture-elec {
+    left: 150px;
+    top: 80px;
+    background-image: url('../Ressources\ Images/affiche-voiture-elec.png');
 }
 
 #element-flappy-tesla{
     left: 400px;
-    top: 246px;
+    top: 80px;
+    background-image: url('../Ressources\ Images/affiche-roadster.png');
+}
+
+#element-turing {
+    left: 650px;
+    top: 80px;
     background-image: url('../Ressources\ Images/affiche-turing.png');
 }
 
 #element-autre {
-    left: 400px;
-    top: 246px;
+    left: 900px;
+    top: 80px;
     background-image: url('../Ressources\ Images/affiche-autre.png');
-}
-
-#element-voiture-elec {
-    left: 150px;
-    top: 246px;
-    background-image: url('../Ressources\ Images/affiche-turing.png');
 }
 
 /* fenêtre */

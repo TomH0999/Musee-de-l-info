@@ -6,7 +6,7 @@ const fenetreCorps = document.getElementById('fenetre-corps');
 const btnFermer = document.getElementById('btn-fermer');
 
 setTimeout(() => {
-    joueur.style.transform = 'translate(35px, 326px)';
+    joueur.style.transform = 'translate(35px, 450px)';
 }, 100);
 
 function deplacerVersElement(element) {
@@ -40,11 +40,10 @@ btnFermer.addEventListener('click', () => {
 elements.forEach((element) => {
     element.addEventListener('click', () => deplacerVersElement(element));
 });
-// Mise à l'échelle du jeu selon la taille de la fenêtre
+
 const jeu = document.getElementById('jeu');
 
 function ajusterEchelle() {
-    // offsetWidth/offsetHeight ignorent le transform : on a la taille réelle (bordures incluses)
     const k = Math.min(window.innerWidth / jeu.offsetWidth, window.innerHeight / jeu.offsetHeight);
     jeu.style.transform = `scale(${k})`;
 }
