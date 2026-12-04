@@ -7,7 +7,7 @@ let compteurArtemis = 0;
 let asteroids = [];
 let spawnTimer = 0;
 
-const OBJECTIF = 50;
+const OBJECTIF = 5;
 
 function creerAsteroide() {
     const el = document.createElement('div');
@@ -121,10 +121,17 @@ function gagnerJeu() {
     compteurArtemis = 0;
     jeuActif = false;
     cancelAnimationFrame(boucleId);
-    alert('Félicitations ! Vous avez esquivé 50 astéroïdes !');
+    alert('Félicitations ! Vous avez esquivé 30 astéroïdes !');
     document.querySelectorAll('.asteroide').forEach(el => el.remove());
-    artemisConteneur.classList.add('cachee');
-    document.getElementById('fenetre').classList.add('cachee');
+    artemisConteneur.innerHTML = `
+            <div>
+                <p><strong>Vous avez esquivé tous les astéroïdes ! ✔</strong></p>
+                <img src="Ressources Images/image-fin-artemis.png" alt="Illustration victoire" class="img-paysage">
+                <p>
+                    Début 2028 : plus d'un demi-siècle après Apollo 17, la mission Artemis IV s'élance pour marquer le grand retour de l'être humain à la surface de la Lune. Une fois en orbite lunaire à bord de la capsule Orion, deux des quatre astronautes basculent dans un atterrisseur géant — le Starship de SpaceX ou le Blue Moon de Blue Origin — pour se poser près du pôle Sud. Leur objectif durant cette semaine historique : explorer les glaces cachées des cratères éternellement plongés dans l'ombre et poser les bases d'une future colonie spatiale vers Mars.
+                </p>
+            </div>
+        `;
 }
 
 document.addEventListener('keydown', function(event) {

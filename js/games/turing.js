@@ -144,8 +144,9 @@ function lancerJeuTuring() {
             if (suspicion < 70) {
                 chat.innerHTML += `<p class="msg-agent">"VERDICT : Tu es humain. Accès autorisé."</p>`;
                 setTimeout(() => {
-                    chat.innerHTML = `
+                    bloc.innerHTML = `
                         <div>
+                            <p><strong>Vous êtes un humain ! ✔</strong></p>
                             <img src="Ressources Images/image-fin-turing.png" alt="Illustration victoire" class="img-paysage">
                             <p>
                                 Mars 2025 : enfermé dans un duel de cinq minutes face à un juge, le modèle GPT-4.5 relève l'épreuve ultime du test de Turing. Son secret pour berner son adversaire ? Imiter à la perfection les messages courts et les fautes de frappe d'un jeune internaute introverti. Verdict : 73 % de réussite, la machine vient officiellement de battre l'humain en devenant plus humaine que nous.
