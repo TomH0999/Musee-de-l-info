@@ -1,9 +1,8 @@
-//Vidéo utilisée https://www.youtube.com/watch?v=3SsYZDJdeXk
 
 const OBSTACLES_A_ESQUIVER = 10;
 const HAUTEUR_JEU = 500;
 const HAUTEUR_TROU = 220;
-const MARGE = 12; // tolérance de collision (px) autour de la voiture
+const MARGE = 20;
 
 const game = document.getElementById("game");
 const block = document.getElementById("block");
@@ -17,7 +16,6 @@ let boucle = null;
 let jumpInterval = null;
 
 function placerTrou() {
-    // le trou occupe de holeY à holeY + 200, toujours dans le cadre de 500px
     hole.style.height = HAUTEUR_TROU + "px";
     const holeY = 20 + Math.random() * (HAUTEUR_JEU - HAUTEUR_TROU - 40);
     hole.style.top = (holeY - HAUTEUR_JEU) + "px";
@@ -26,7 +24,7 @@ function placerTrou() {
 function relancerAnimations() {
     [block, hole].forEach((el) => {
         el.style.animation = "none";
-        void el.offsetWidth; // force le navigateur à relancer l'animation
+        void el.offsetWidth;
         el.style.animation = "";
     });
 }
