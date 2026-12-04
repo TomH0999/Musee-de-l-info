@@ -28,11 +28,15 @@ function lancerJeuFlappyTesla(){
     var holeTop = parseInt(window.getComputedStyle(hole).getPropertyValue("top"));
     var characterTop =  
     parseInt(window.getComputedStyle(character).getPropertyValue("top"));
-    var cTop = -(800-characterTop);
-    if((characterTop>720) || ((blockleft<10)&&(blockleft>-5)&&((cTop<holeTop)||(cTop>holeTop)))){
+    var cTop = -(500-characterTop);
+    if((characterTop>720) || ((blockleft<20) && (blockleft>-50)&& ((cTop<holeTop) || (cTop+20>holeTop+200)))){
       alert("Perdu nombre d'obstacles évités " + counter + "/1O");
       character.style.top = 300 + "px";
       resetCounter();
+    }
+
+    if(counter == 3){
+      alert("Bravo vous avez esquivé tout les obstacles")
     }
   }, 10);
     
@@ -45,7 +49,6 @@ function lancerJeuFlappyTesla(){
       parseInt(window.getComputedStyle(character).getPropertyValue("top"));
       if((characterTop>6) && (counter<15)){
       character.style.top = (characterTop - 5.5)+"px";
-      resetCounter();
       }
       if(jumpingCount>20){
         clearInterval(jumpInterval);
