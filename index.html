@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/styleVoitureElec.css">
     <link rel="stylesheet" href="css/styleFlappyTesla.css">
+    <link rel="stylesheet" href="css/styleTuring.css">
 </head>
 
 <body>
@@ -56,6 +57,7 @@
             </header>
 
             <div id="fenetre-corps">
+
                 <div id="voitureElec" class="cachee">
                     <header>
                         <h3>
@@ -73,13 +75,21 @@
                     </div>
 
                 </div>
+
                 <div id="flappy-tesla" class="cachee">
-                <div id="game">
-                    <div id="block"></div>
-                    <div id="hole"></div>
-                    <div id="character"></div>
+                    <div id="game">
+                        <div id="block"></div>
+                        <div id="hole"></div>
+                        <div id="character"></div>
+                    </div>
                 </div>
-            </div>
+
+                <div id="turing" class="cachee">
+                    <p id="turing-suspicion">Suspicion : 30%</p>
+                    <div id="turing-chat"></div>
+                    <div id="turing-reponses"></div>
+                </div>
+
             </div>
         </div>
 
@@ -87,8 +97,9 @@
     </div>
 
     <script src="js/script.js" defer></script>
-    <script src="js/games/voitureElec.js"></script>
-    <script src="js/games/flappyTesla.js"></script>
+    <script src="js/games/voitureElec.js" defer></script>
+    <script src="js/games/flappyTesla.js" defer></script>
+    <script src="js/games/turing.js" defer></script>
 </body>
 
 </html>
