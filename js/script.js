@@ -95,8 +95,9 @@ let activiteEnCours = null;
 
 function fermerFenetre() {
     fenetre.classList.add('cachee');
-    document.querySelectorAll('#fenetre-corps > div').forEach((divJeu) => {
-        divJeu.classList.add('cachee');
+    if (typeof arreterJeuFlappyTesla === 'function') arreterJeuFlappyTesla();
+    document.querySelectorAll('#fenetre-corps > div').forEach((jeu) => {
+        jeu.classList.add('cachee');
     });
     activiteEnCours = null;
 }
