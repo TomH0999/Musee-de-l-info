@@ -16,9 +16,12 @@ function deplacerVersElement(element) {
         ouvrirFenetre(element);
         return;
     }
-
+    joueur.style.backgroundImage = `url('Ressources Images/personnage-marche.png')`;
     joueur.style.transform = cible;
-    joueur.addEventListener('transitionend', () => ouvrirFenetre(element), { once: true });
+    joueur.addEventListener('transitionend', () => {
+        joueur.style.backgroundImage = `url('Ressources Images/personnage.png')`;
+        ouvrirFenetre(element);
+    }, { once: true });
 }
 
 function ouvrirFenetre(element) {
