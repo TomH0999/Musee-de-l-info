@@ -89,6 +89,8 @@ function ouvrirFenetre(element) {
     if (element.dataset.activite === 'turing') lancerJeuTuring(); // juste un exemple
     if (element.dataset.activite === 'voiture-elec') lancerJeuVoitureElec();
     if (element.dataset.activite === 'flappy-tesla') lancerJeuFlappyTesla();
+    if (element.dataset.activite === 'artemis') lancerJeuArtemis();
+
 }
 
 let activiteEnCours = null;
