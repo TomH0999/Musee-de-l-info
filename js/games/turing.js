@@ -141,8 +141,22 @@ function lancerJeuTuring() {
         etat.textContent = `Suspicion : ${suspicion}%`;
 
         if (tour >= questions.length || suspicion >= 100) {
-            const msg = suspicion < 70 ? "VERDICT : Tu es humain. Accès autorisé." : "ALERTE : IA démasquée !";
-            chat.innerHTML += `<p class="msg-agent">${msg}</p>`;
+            if (suspicion < 70) {
+                chat.innerHTML += `<p class="msg-agent">"VERDICT : Tu es humain. Accès autorisé."</p>`;
+                setTimeout(() => {
+                    chat.innerHTML = `
+                        <div>
+                            <img src="Ressources Images/image-fin-turing.png" alt="Illustration victoire" class="img-paysage">
+                            <p>
+                                Mars 2025 : enfermé dans un duel de cinq minutes face à un juge, le modèle GPT-4.5 relève l'épreuve ultime du test de Turing. Son secret pour berner son adversaire ? Imiter à la perfection les messages courts et les fautes de frappe d'un jeune internaute introverti. Verdict : 73 % de réussite, la machine vient officiellement de battre l'humain en devenant plus humaine que nous.
+                            </p>
+                        </div>
+                    `;
+                }, 3000);
+            }else {
+                chat.innerHTML += `<p class="msg-agent">"ALERTE : IA démasquée !"</p>`;
+                alert("ALERTE : IA démasquée !");
+            }
             return;
         }
 

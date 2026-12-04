@@ -51,3 +51,9 @@
 .bulle-joueur {
     align-self: flex-end;
 }
+
+.img-paysage {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
