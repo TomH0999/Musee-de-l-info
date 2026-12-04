@@ -98,6 +98,35 @@ body {
     cursor: not-allowed;
 }
 
+#date1,
+#date2,
+#date3,
+#date4 {
+    position: absolute;
+    top: 50px;
+    color: #fff;
+    background-color: #D4AF37;
+    border: 2px solid #967713;
+    border-radius: 6px;
+    padding: 0 5px;
+}
+
+#date1 {
+    left: 235px;
+}
+
+#date2 {
+    left: 485px;
+}
+
+#date3 {
+    left: 735px;
+}
+
+#date4 {
+    left: 985px;
+}
+
 /* les éléments : */
 
 #element-voiture-elec {
@@ -112,7 +141,7 @@ body {
     background-image: url('../Ressources\ Images/affiche-turing.png');
 }
 
-#element-flappy-tesla{
+#element-flappy-tesla {
     left: 650px;
     top: 80px;
     background-image: url('../Ressources\ Images/affiche-roadster.png');
