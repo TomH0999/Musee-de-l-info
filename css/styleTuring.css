@@ -22,7 +22,8 @@
 }
 
 #turing-chat {
-    height: 230px;
+    min-height: 230px;
+    max-height: 450px;
     overflow-y: auto;
     display: flex;
     flex-direction: column;
@@ -33,7 +34,8 @@
     border-radius: 6px;
 }
 
-.bulle {
+/* Applique le format bulle à toutes les réponses du chat */
+.bulle, .msg-agent, #turing-chat p {
     max-width: 82%;
     padding: 10px 14px;
     border-radius: 8px;
@@ -41,7 +43,8 @@
     line-height: 1.4;
 }
 
-.bulle-agent {
+/* Gère à la fois .bulle-agent et .msg-agent */
+.bulle-agent, .msg-agent {
     align-self: flex-start;
     background-color: #243447;
     color: #e0f7fa;
@@ -50,6 +53,28 @@
 
 .bulle-joueur {
     align-self: flex-end;
+    background-color: #D4AF37;
+    color: #121212;
+    font-weight: 500;
+}
+
+/* Style pour tous les boutons des mini-jeux (Turing + Voiture Élec) */
+#fenetre-corps button {
+    background-color: #161d24;
+    color: #fff;
+    border: 2px solid #967713;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 6px;
+}
+
+#fenetre-corps button:hover {
+    background-color: #243447;
+    border-color: #fff;
 }
 
 .img-paysage {
