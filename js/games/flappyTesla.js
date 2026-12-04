@@ -85,7 +85,15 @@ function tick() {
     if (counter >= OBSTACLES_A_ESQUIVER) {
         arreterJeuFlappyTesla();
         alert("Bravo, vous avez esquivé tous les obstacles !");
-        demarrerFlappy();
+        document.querySelector('#flappy-tesla').innerHTML = `
+            <div>
+                <p><strong>Vous avez passé toutes les portes ! ✔</strong></p>
+                <img src="Ressources Images/image-fin-flappy-tesla.png" alt="Illustration victoire" class="img-paysage">
+                <p>
+                    Née en 2008 comme première sportive de série à batterie lithium-ion et entrée dans la légende en 2018 à bord d'une fusée Falcon Heavy, la Tesla Roadster a écrit un chapitre totalement fou en octobre 2026. Équipée de dix propulseurs à air comprimé hérités de SpaceX et d'un système d'aspiration sous le châssis, cette nouvelle génération pulvérise le 0 à 100 km/h en moins d'une seconde. Sa déclinaison extrême baptisée « Rocket » — non homologuée sur route et réservée sur invitation — utilise même ces tuyères pour quitter brièvement le sol, exécuter des vrilles en plein air et atterrir.
+                </p>
+            </div>
+        `;
     }
 }
 

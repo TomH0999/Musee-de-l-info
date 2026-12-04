@@ -1,12 +1,9 @@
 var i = 0, id = null, width = 0;
 var acc = 1;
 var maxAcc = 7;
-const htmlInitialVoiture = document.querySelector('#voitureElec').innerHTML;
-
 
 function lancerJeuVoitureElec(){
     const element = document.querySelector('#voitureElec');
-    element.innerHTML = htmlInitialVoiture;
     element.classList.remove('cachee');
 }
 
