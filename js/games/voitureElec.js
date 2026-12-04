@@ -40,7 +40,7 @@ function stopmove() {
         setTimeout(() => {
             document.querySelector('#voitureElec').innerHTML = `
                 <div>
-                    <p><strong>La voiture est chargée à ${Math.round(width)} % ✔</strong></p>
+                    <p><strong>La voiture est bien chargée ! ✔</strong></p>
                     <img src="Ressources Images/image-fin-voiture-elec.png" alt="Illustration victoire" class="img-paysage">
                     <p>
                         2006 : alors que la voiture électrique est jugée lente et sans avenir, un outsider californien renverse la table en dévoilant le prototype de la Tesla Roadster. Son coup de génie ? Assembler 6 831 petites cellules lithium-ion — les mêmes que dans nos ordinateurs portables — pour créer la première batterie capable de propulser une sportive à plus de 350 km d'autonomie. Le pari est gagné : l'électrique cesse d'être un gadget écologique pour devenir désirable, déclenchant une course mondiale vers l'automobile connectée et zéro émission.
