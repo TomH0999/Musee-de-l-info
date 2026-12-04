@@ -1,4 +1,4 @@
-const terrain = document.getElementById('terrain');
+const jeu = document.getElementById('jeu');
 const joueur = document.getElementById('joueur');
 const elements = document.querySelectorAll('.element');
 const fenetre = document.getElementById('fenetre');
@@ -7,20 +7,60 @@ const fenetreCorps = document.getElementById('fenetre-corps');
 const btnFermer = document.getElementById('btn-fermer');
 const mur = document.getElementById('mur-oubli');
 const compteurOubli = document.getElementById('compteur-oubli');
+const notif = document.getElementById('notifications');
+
+let compteur = 0;
 
 setTimeout(() => {
     joueur.style.transform = 'translate(35px, 450px)';
 }, 100);
 
+function oublier(activite) {
+    const affiche = document.querySelector(`.element[data-activite="${activite}"]`);
+    if (affiche && !affiche.classList.contains('oublie')) {
+        affiche.classList.add('oublie');
+        if (activiteEnCours === activite) {
+            fermerFenetre();
+        }
+        notif.textContent = `Vous avez oublié le souvenir "${affiche.dataset.titre}"...`;
+        notif.classList.remove('cachee');
+        setTimeout(() => {
+            notif.textContent = '';
+            notif.classList.add('cachee');
+        }, 3000);
+    }
+}
+
+let alerte = false;
+
 function murAvance() {
-    const largeurMax = terrain.style.width;
+    const largeurMax = jeu.clientWidth;
     if (compteur < largeurMax) {
         compteur++;
-        mur.style.width = `${compteur}px`;
-        compteurOubli.textContent = `${compteur} / ${largeurMax}`;
-        requestAnimationFrame(murAvance);
+        const pourcentage = (compteur / largeurMax) * 100;
+        mur.style.width = `${pourcentage}%`;
+        compteurOubli.textContent = `Souvenirs oubliés : ${compteur} / ${largeurMax}`;
+        if (compteur >= 250) {
+            oublier('voiture-elec');
+            if (compteur >= 500) {
+                oublier('turing');
+                if (compteur >= 750) {
+                    oublier('flappy-tesla');
+                    if (compteur >= 1000 && !alerte) {     
+                        alerte = true;
+                        oublier('artemis');
+                        setTimeout(() => {
+                            alert('Vous avez oublié tous les souvenirs de votre périple en 2046 !');
+                        }, 1500);
+                    }
+                }
+            }
+        }
+        setTimeout(() => {
+            requestAnimationFrame(murAvance);
+        }, 100);
     }else {
-        alert('')
+        return;
     }
 }
 
@@ -40,6 +80,9 @@ function deplacerVersElement(element) {
 }
 
 function ouvrirFenetre(element) {
+    if (element.classList.contains('oublie')) return;
+
+    activiteEnCours = element.dataset.activite;
     fenetreTitre.textContent = element.dataset.titre;
     fenetre.classList.remove('cachee');
 
@@ -48,19 +91,22 @@ function ouvrirFenetre(element) {
     if (element.dataset.activite === 'flappy-tesla') lancerJeuFlappyTesla();
 }
 
-btnFermer.addEventListener('click', () => {
+let activiteEnCours = null;
+
+function fermerFenetre() {
     fenetre.classList.add('cachee');
     if (typeof arreterJeuFlappyTesla === 'function') arreterJeuFlappyTesla();
     document.querySelectorAll('#fenetre-corps > div').forEach((jeu) => {
         jeu.classList.add('cachee');
     });
-});
+    activiteEnCours = null;
+}
+
+btnFermer.addEventListener('click', fermerFenetre);
 
 elements.forEach((element) => {
     element.addEventListener('click', () => deplacerVersElement(element));
 });
-
-const jeu = document.getElementById('jeu');
 
 function ajusterEchelle() {
     const k = Math.min(window.innerWidth / jeu.offsetWidth, window.innerHeight / jeu.offsetHeight);
@@ -69,3 +115,5 @@ function ajusterEchelle() {
 
 ajusterEchelle();
 window.addEventListener('resize', ajusterEchelle);
+
+requestAnimationFrame(murAvance);
