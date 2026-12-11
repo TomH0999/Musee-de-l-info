@@ -6,7 +6,7 @@ Le visiteur traverse un musée du futur. Chaque affiche représente une innovati
 
 **Jouer :** https://lemuseedelinfo.fr/ ou https://tomh0999.github.io/Musee-de-l-info/
 
-![Capture du musée](capture.png)
+![Capture du musée](Ressources%20Images/capture.png)
 
 ## Comment ça marche
 
